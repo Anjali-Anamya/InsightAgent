@@ -2,9 +2,6 @@
 AI-Powered Autonomous Business Intelligence Analyst
 
 
-* Yes. Here is the **complete simplified roadmap**, with everything we've already completed marked ✅.
-* We are **not restarting**; we are pivoting away from the unnecessary PostgreSQL path.
-
 # 🚀 InsightAgent — Complete Project Roadmap
 
 ## Phase 1 — Project Foundation
@@ -324,75 +321,6 @@ Observed + calculated
 * [ ] **Step 21:** Add screenshots
 * [ ] **Step 22:** Add demo scenarios
 
-## Career
-
-* [ ] **Step 23:** Write resume project description
-* [ ] **Step 24:** Write LinkedIn project post
-* [ ] **Step 25:** Prepare project explanation
-* [ ] **Step 26:** Prepare interview questions
-* [ ] **Step 27:** Prepare architecture explanation
-* [ ] **Step 28:** Prepare GenAI/ML/SQL questions
-
-### 🎯 Final milestone
-
-You will have a **working AI Business Analyst application**, not just a collection of notebooks.
-
----
-
-# 📍 Where we are RIGHT NOW
-
-```text
-PHASE 1 — Foundation
-████████████░░░░░░░░  ~55%
-
-GitHub                    ✅
-Local repository          ✅
-Folder structure          ✅
-Virtual environment       ✅
-Initial dependencies      ✅
-Streamlit                 ⬜
-First working UI          ⬜
 
 
-PHASE 2 — Dataset
-░░░░░░░░░░░░░░░░░░░░      0%
 
-PHASE 3 — Analytics
-░░░░░░░░░░░░░░░░░░░░      0%
-
-PHASE 4 — AI Analyst
-░░░░░░░░░░░░░░░░░░░░      0%
-
-PHASE 5 — Visualization
-░░░░░░░░░░░░░░░░░░░░      0%
-
-PHASE 6 — Anomaly Detection
-░░░░░░░░░░░░░░░░░░░░      0%
-
-PHASE 7 — Root Cause
-░░░░░░░░░░░░░░░░░░░░      0%
-
-PHASE 8 — Forecast + Recommendations
-░░░░░░░░░░░░░░░░░░░░      0%
-
-PHASE 9 — Trust + Evaluation
-░░░░░░░░░░░░░░░░░░░░      0%
-
-PHASE 10 — Deployment + Portfolio
-░░░░░░░░░░░░░░░░░░░░      0%
-```
-
-### ⚠️ What about the PostgreSQL work?
-
-* `database/schema.sql` → **created but no longer needed for MVP**
-* PostgreSQL → **not part of our immediate project**
-* You don't need to delete anything.
-* We'll simply leave it there and focus on the simpler architecture.
-
-### 🔥 The important part
-
-From the **next step**, we're no longer doing boring setup.
-
-**Next = Phase 1, Step 6: install Streamlit + Plotly → build your first actual InsightAgent screen.**
-
-After that, every phase will produce something **visible and useful**.
