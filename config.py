@@ -1,0 +1,6 @@
+APP_NAME = "InsightAgent"
+APP_VERSION = "0.1.0"
+
+SUPPORTED_FILE_TYPES = ["csv", "xlsx"]
+
+MAX_PREVIEW_ROWS = 10
